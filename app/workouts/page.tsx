@@ -43,8 +43,8 @@ export default function WorkoutsPage() {
 
       <section className="workout-rize-bridge">
         <img src="/assets/rize-logo-web.png" alt="RIZE" width="110" height="110" />
-        <div><p className="section-kicker">Coming soon</p><h2>RIZE ist noch in Entwicklung.</h2><p>Flo arbeitet an einer App für flexible Tagesaufgaben. Einen ersten Einblick gibt es schon jetzt.</p></div>
-        <Link className="button" href="/rize">Einblick ansehen <span>↗</span></Link>
+        <div><p className="section-kicker">RIZE-App</p><h2>Eine Übung für deinen Tag.</h2><p>Mit RIZE kannst du auch zwischen den Live-Workouts trainieren. Flo zeigt dir die Übungen direkt in der App.</p></div>
+        <Link className="button" href="/rize">RIZE-App entdecken</Link>
       </section>
 
       <section className="contact workout-contact">
