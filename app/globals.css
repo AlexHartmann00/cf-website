@@ -430,12 +430,23 @@ footer { font-size:12px; }
 
 /* RIZE follows the app's own dark blue visual language */
 .rize-page { background:#f5f8fc; }
-.rize-hero { min-height:760px; background:radial-gradient(circle at 10% 0%,#90CAF9 0%,#1670D2 28%,#0D47A1 58%,#000 105%); }
+.rize-hero {
+  min-height:680px;
+  grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);
+  gap:clamp(28px,4vw,64px);
+  background:radial-gradient(ellipse at 75% 20%,#174b85,#0b284d 52%,#071525 100%);
+}
 .rize-orb { display:none; }
-.rize-hero h1 { font-size:31px; color:#fff; }
+.rize-hero h1 { font-size:clamp(31px,3.8vw,52px); line-height:1.08; color:#fff; }
 .rize-hero .eyebrow { color:var(--cyan); }
 .rize-hero .eyebrow span { background:var(--cyan); }
-.rize-hero .lead { font-size:14px; font-weight:500; color:rgba(255,255,255,.88); }
+.rize-hero .lead { font-size:16px; font-weight:500; color:rgba(255,255,255,.88); }
+.rize-hero .store-buttons { margin-top:26px; }
+.rize-page .apple-badge-link img { width:144px; }
+.rize-page .google-badge-link img { width:162px; margin:-8px -9px; }
+.rize-page .store-badge-link { border-radius:9px; }
+.rize-page .store-badge-link:focus-visible { outline:3px solid var(--cyan); outline-offset:4px; }
+.rize-cta .store-buttons { justify-content:center; }
 .rize-hero .button { background:#fff; color:var(--blue-dark); }
 .rize-hero .button:hover { background:#eaf7ff; color:#0b427e; }
 .rize-hero .text-link { color:#fff; }

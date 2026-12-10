@@ -3,9 +3,22 @@ import { SiteHeader } from "../components/site-header";
 import { SiteFooter } from "../components/site-footer";
 
 export const metadata: Metadata = {
-  title: "RIZE-App – Coming soon",
-  description: "RIZE ist noch in Entwicklung. Hier bekommst du einen ersten Einblick in die Trainings-App von Coach Flo.",
+  title: "RIZE-App – Dein täglicher Impuls",
+  description: "Die Trainings-App von Coach Flo mit passenden Tagesaufgaben, Übungsvideos und deinem Trainingsfortschritt. Im App Store und bei Google Play.",
 };
+
+function StoreLinks() {
+  return (
+    <div className="store-buttons" aria-label="RIZE herunterladen">
+      <a className="store-badge-link apple-badge-link" href="https://apps.apple.com/de/app/id6756070104">
+        <img src="/assets/download-app-store.svg" alt="RIZE im App Store laden" width="120" height="40" />
+      </a>
+      <a className="store-badge-link google-badge-link" href="https://play.google.com/store/apps/details?id=de.coachflo.rize">
+        <img src="/assets/google-play-badge.png" alt="RIZE bei Google Play herunterladen" width="646" height="250" />
+      </a>
+    </div>
+  );
+}
 
 const features = [
   ["Deine Tagesaufgabe", "RIZE kombiniert Übung, Intensität und Umfang passend zu deinem persönlichen Level.", "▰"],
@@ -20,34 +33,21 @@ export default function RizePage() {
       <SiteHeader inverse />
 
       <section className="rize-hero">
-        <div className="rize-orb orb-one" />
-        <div className="rize-orb orb-two" />
         <div className="rize-hero-copy">
-          <div className="rize-brand">
-            <img src="/assets/rize-logo-web.png" alt="RIZE Logo" width="100" height="100" />
-            <span>RIZE</span>
-          </div>
-          <p className="eyebrow"><span /> Coming soon · Die RIZE-App ist noch in Entwicklung</p>
-          <h1>Training, das bald in deinen Tag passt.</h1>
-          <p className="lead">Mit RIZE entwickelt Flo eine App für persönliche Tagesaufgaben, verständlich erklärte Übungen und einen Überblick über deinen Fortschritt. Hier siehst du schon jetzt, woran wir arbeiten.</p>
-          <div className="hero-actions">
-            <a className="text-link" href="#features">Ersten Einblick ansehen <span>↓</span></a>
-          </div>
-          <p className="cta-note">Noch nicht im App Store oder bei Google Play erhältlich.</p>
+          <p className="section-kicker light">Die Trainings-App von Coach Flo</p>
+          <h1>RIZE: Training, das in deinen Tag passt.</h1>
+          <p className="lead">Mit RIZE bekommst du eine Tagesaufgabe, die zu deinem Level passt. Flo zeigt dir die Übungen im Video, und in der App siehst du, was du schon geschafft hast.</p>
+          <StoreLinks />
         </div>
         <div className="rize-hero-visual">
-          <img src="/assets/rize-hero.png" alt="Vorschau der RIZE-App mit Tagesaufgabe, Übungsansicht und Trainingstimer" />
+          <img src="/assets/rize-launch-hero.webp" alt="Die RIZE-App mit Tagesaufgabe, Übungsansicht und Trainingstimer" width="1535" height="1024" fetchPriority="high" />
         </div>
-      </section>
-
-      <section className="rize-proof">
-        <span>TRAINING</span><i /> <span>PROGRESS</span><i /> <span>COACHING</span><i /> <span>MOMENTUM</span>
       </section>
 
       <section className="rize-features" id="features">
         <div className="section-head">
           <div><p className="section-kicker">Das steckt in RIZE</p><h2>Übersichtlich und leicht zu nutzen.</h2></div>
-          <p>Geplant sind machbare Trainingsimpulse für deinen Tag und ein klarer Überblick über deinen Verlauf – ohne komplizierte Planung.</p>
+          <p>Du bekommst eine passende Übung für deinen Tag und behältst deinen Trainingsfortschritt im Blick.</p>
         </div>
         <div className="feature-grid">
           {features.map(([title, text, icon]) => <article key={title}><span>{icon}</span><h3>{title}</h3><p>{text}</p></article>)}
@@ -66,11 +66,10 @@ export default function RizePage() {
         </div>
       </section>
 
-      <section className="rize-cta" id="coming-soon">
-        <img src="/assets/rize-logo-web.png" alt="" width="130" height="130" />
-        <p className="section-kicker light">Coming soon</p>
-        <h2>RIZE braucht noch etwas Zeit.</h2>
-        <p>Die App ist noch nicht veröffentlicht. Sobald sie verfügbar ist, findest du die offiziellen Store-Links hier.</p>
+      <section className="rize-cta" id="download">
+        <h2>RIZE herunterladen</h2>
+        <p>Für iPhone, iPad und Android. Du kannst kostenlos starten.</p>
+        <StoreLinks />
       </section>
 
       <SiteFooter />
